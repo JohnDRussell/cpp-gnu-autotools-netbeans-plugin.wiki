@@ -1,7 +1,7 @@
-```cpp
+```
 
-..		
-src	Added Autotools_Templates directory inside cpp_projects directory.	a year ago
+All the following files get added to a new project if you need them.
+
 AUTHORS	Added Autotools_Templates directory inside cpp_projects directory.	a year ago
 BUGS	Added Autotools_Templates directory inside cpp_projects directory.	a year ago
 COPYING	Added Autotools_Templates directory inside cpp_projects directory.	a year ago

@@ -1,6 +1,4 @@
-```
-
-#!cpp
+```cpp
 
 ..		
 src	Added Autotools_Templates directory inside cpp_projects directory.	a year ago

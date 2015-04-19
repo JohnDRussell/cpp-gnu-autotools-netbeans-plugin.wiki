@@ -80,4 +80,7 @@ Once all your changes are complete, you will need to recreate the nbm file used 
 <br/>
 To install the plugin again after building, follow the steps outlined in the [Installation](autotools_install) page.  The only difference is select your newly built nbm file instead of downloading.
 <br/>
+
+[Sign the NMB File](sign_nmb)
+
 [return to Home](Home)

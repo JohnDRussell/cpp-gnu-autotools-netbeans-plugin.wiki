@@ -15,11 +15,11 @@ Each menu item calls up a dialog with editable options.
 Netbeans Extension Plug-in to extend C/C++ to add Gnu Autotools
 program operation by GUI.
 
-[https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/autotools_thumb_small.png]
+![AutoTools Icon](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/autotools_thumb_small.png)
 
 Autotools are a group of software written by
-[https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/Heckert_GNU_white_scaled.png]
-[http://www.gnu.org/software/software.html GNU Operating System]
+![Heckert GNU Image](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/Heckert_GNU_white_scaled.png)
+![GNU Icon](http://www.gnu.org/software/software.html GNU Operating System)
 <br/>
 The group of autotools software used by this plugin are:
   * libtoolize

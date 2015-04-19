@@ -11,9 +11,7 @@ Provides menu options for Run->Autotools: Libtoolize ACLocal AutoHeader AutoMake
 Each menu item calls up a dialog with editable options.
 
 
-summary Main Introduction page
-
-= Introduction =
+#= Introduction =
 
 Netbeans Extension Plug-in to extend C/C++ to add Gnu Autotools
 program operation by GUI.

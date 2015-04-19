@@ -10,16 +10,15 @@ Provides menu options for Run->Autotools: Libtoolize ACLocal AutoHeader AutoMake
 
 Each menu item calls up a dialog with editable options.
 
-
 #= Introduction =
 
 Netbeans Extension Plug-in to extend C/C++ to add Gnu Autotools
 program operation by GUI.
 
-[https://cpp-gnu-autotools-netbeans-plugin.googlecode.com/git/cpp_projects/images/autotools_thumb_small.png]
+[https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/autotools_thumb_small.png]
 
 Autotools are a group of software written by
-[https://cpp-gnu-autotools-netbeans-plugin.googlecode.com/git/cpp_projects/images/Heckert_GNU_white_scaled.png]
+[https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/Heckert_GNU_white_scaled.png]
 [http://www.gnu.org/software/software.html GNU Operating System]
 <br/>
 The group of autotools software used by this plugin are:
@@ -30,9 +29,9 @@ The group of autotools software used by this plugin are:
   * autoconf
 
 
-= Details =
+#= Details =
 
-[autotools_install Installation]
+[Installation](autotools_install)
 
 This plugin works for Ubuntu 12.04+ linux only.
 
@@ -47,8 +46,8 @@ In the Autotools menu you will find:
   * Configure Project
   * Clean Autotools Files
 
-= Tutorials =
-[genCPrjTut Generic C Project Tutorial]
+#= Tutorials =
+[Generic C Project Tutorial](genCPrjTut)
 
-= Build from source =
-[buildFromSource Building from source]
+#= Build from source =
+[Building from source](buildFromSource)

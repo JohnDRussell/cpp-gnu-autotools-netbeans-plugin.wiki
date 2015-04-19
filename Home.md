@@ -19,7 +19,7 @@ program operation by GUI.
 
 Autotools are a group of software written by
 ![Heckert GNU Image](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/Heckert_GNU_white_scaled.png)
-![GNU Icon](http://www.gnu.org/software/software.html GNU Operating System)
+[GNU Operating System](http://www.gnu.org/software/software.html)
 <br/>
 The group of autotools software used by this plugin are:
   * libtoolize

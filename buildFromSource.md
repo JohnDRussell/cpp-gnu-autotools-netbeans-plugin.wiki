@@ -39,7 +39,7 @@ To uninstall select Plugins:
 <br/>
 
 Then select the Installed tab and select this plugin.  Then select Uninstall:<br/>
-![](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/BldSrc/Uninstall.png)
+![Uninstall](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/BldSrc/Uninstall.png)
 <br/>
 
 If you want to test your changes, then select Run. <br/>
@@ -49,15 +49,15 @@ Run will start another instance of Netbeans 7.4 with the new plugin code tempora
 #= C++ Executables =
 <br/>
 
-This plugin uses 7 executables to accomplish the running of the autotools files.  This is because they are perl scripts.  The !HandleFilePermissions.java Class in the !CppGnuAutoTools uses the java.io.Process.  This Process does not handle perl script very well.  So, I created executables to be called by java.io.Process.
+This plugin uses 7 executables to accomplish the running of the autotools files.  This is because they are perl scripts.  The HandleFilePermissions.java Class in the CppGnuAutoTools uses the java.io.Process.  This Process does not handle perl script very well.  So, I created executables to be called by java.io.Process.
 <br/>
 
-To build these exectuables, Close the !CppGnuAutoTools project and open the C++ Projects.  To do this, select Open Project...<br/>
+To build these exectuables, Close the CppGnuAutoTools project and open the C++ Projects.  To do this, select Open Project...<br/>
 ![Open Project](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/BldSrc/OpenPrj.png)
 <br/>
 
-Then navigate to the root of the download.  DO NOT double click the root project, that will just open !CppGnuAutoTools netbeans module again.<br/>
-Instead, left click once on the little arrow next to the root name !CppGnuAutoTools.  This will expose the inner directories.<br/>
+Then navigate to the root of the download.  DO NOT double click the root project, that will just open CppGnuAutoTools netbeans module again.<br/>
+Instead, left click once on the little arrow next to the root name CppGnuAutoTools.  This will expose the inner directories.<br/>
 
 ![Select Cpp Project](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/BldSrc/SelectCppPrj.png)
 <br/>
@@ -68,16 +68,16 @@ Double Click on the sub-folder labelled cpp_projects.  In this folder you will s
 <br/>
 
 Then simply make your desired changes and select build.<br/>
-Note: The Makefile of each project contains a .build-post statement that will place the newly compiled executable into the correct folder of the !CppGnuAutoTools project, ready to create a fresh nbm file.<br/>
+Note: The Makefile of each project contains a .build-post statement that will place the newly compiled executable into the correct folder of the CppGnuAutoTools project, ready to create a fresh nbm file.<br/>
 <br/>
 #= Creating the NBM file =
 <br/>
-Once all your changes are complete, you will need to recreate the nbm file used to install your plugin.  To do that close all projects and reopen the !CppGnuAutoTools Netbeans plugin project as shown earlier on this page.  Then right click on the Main Project !CppGnuAutoTools and select Create NBM:<br/>
+Once all your changes are complete, you will need to recreate the nbm file used to install your plugin.  To do that close all projects and reopen the CppGnuAutoTools Netbeans plugin project as shown earlier on this page.  Then right click on the Main Project CppGnuAutoTools and select Create NBM:<br/>
 ![Create NBM](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/BldSrc/CreateNBM.png)
 <br/>
 <br/>
 #= Install Fresh Build =
 <br/>
-To install the plugin again after building, follow the steps outlined in the [autotools_install Installation] page.  The only difference is select your newly built nbm file instead of downloading.
+To install the plugin again after building, follow the steps outlined in the [Installation](autotools_install) page.  The only difference is select your newly built nbm file instead of downloading.
 <br/>
 [return to Home](Home)

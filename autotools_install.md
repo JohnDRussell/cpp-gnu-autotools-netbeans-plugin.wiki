@@ -3,7 +3,7 @@
 #= Installation Instructions =
 
 First download the file:<br/>
-[org-netbeans-modules-cppgnuautotools.nbm](https://cpp-gnu-autotools-netbeans-plugin.googlecode.com/git/build/org-netbeans-modules-cppgnuautotools.nbm)
+[org-netbeans-modules-cppgnuautotools.nbm](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/build/org-netbeans-modules-cppgnuautotools.nbm)
 <br/>
 Then start Netbeans 7.4 on Ubuntu 12.04 or greater.
 <br/>

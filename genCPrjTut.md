@@ -55,10 +55,10 @@ If you are not happy with the settings you chose and would like to start over ag
 To run this if needed select <b>Run Clean Autotools</b><br/>
 <br/>
 Now your project has a makefile. What you should do now is
-  * Close this project.
-  * Close Netbeans.
-  * Open Netbeans back up
-  * Select File->New Project again.
+* Close this project.
+* Close Netbeans.
+* Open Netbeans back up
+* Select File->New Project again.
 <br/>
 <br/>
 <br/>
@@ -77,4 +77,5 @@ Select the folder of your new autotools project. Then select ok.  In the New Pro
 Select <b>Run</b> and the output window will show you:<br/>
 Hello World<br/>
 <b><font color="green">Run Successful!</font></b><br/>
+<br/>
 [Back to Home](Home)

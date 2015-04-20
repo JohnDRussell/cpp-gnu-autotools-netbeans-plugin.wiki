@@ -58,7 +58,7 @@ Now your project has a makefile. What you should do now is
 * Close this project.
 * Close Netbeans.
 * Open Netbeans back up
-* Select File->New Project again.
+* Select File - New Project again.
 <br/>
 <br/>
 <br/>

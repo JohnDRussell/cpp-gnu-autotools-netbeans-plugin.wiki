@@ -32,9 +32,9 @@ In this dialog you can check as many checkboxes as you need to.  With libtoolize
 If you want to add an option that is not listed, then just type it manually into the options edit box of the dialog.<br/>
 When all your selections and options are filled in as desired press the <b>Execute</b> button.  If you decide you don't want to run libtoolize at this time then select the <b>Cancel</b> button and the action will be cancelled.<br/>
 Repeat this process for <b>Run ACLocal</b><br/>
-Then for <b>Run !AutoHeader</b><br/>
-Then for <b>Run !AutoMake</b><br/>
-Notice the dialog for !AutoMake:<br/>
+Then for <b>Run AutoHeader</b><br/>
+Then for <b>Run AutoMake</b><br/>
+Notice the dialog for AutoMake:<br/>
 ![Automake dialog](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/CTut/automake_dialog.png)
 <br/>
 Automake has many more options than libtoolize.  Some have more, some have less.<br/>

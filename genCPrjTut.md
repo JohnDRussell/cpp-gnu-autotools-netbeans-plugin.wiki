@@ -4,7 +4,7 @@
 
 To create a new Autotools style deployable project follow this tutorial.
 
-Start up Netbeans 7.4 and make sure the CppGnuAutotools plugin is properly installed See [autotools_install Installing CppGnuAutotools Plugin].
+Start up Netbeans 7.4 and make sure the CppGnuAutotools plugin is properly installed See [Installing CppGnuAutotools Plugin](autotools_install).
 
 Start by selecting New Project... from the File menu.  Then navigate
 to the C/C++ section and<br/>

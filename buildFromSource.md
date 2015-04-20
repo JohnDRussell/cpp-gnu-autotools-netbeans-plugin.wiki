@@ -127,6 +127,20 @@ Once opened you will see the Netbeans Module sources:<br/>
 Just make your changes and select build or clean and build.
 <br/>
 
+#= Creating the NBM file =
+<br/>
+Once all your changes are complete, you will need to recreate the nbm file used to install your plugin.  To do that close all projects and reopen the CppGnuAutoTools Netbeans plugin project as shown earlier on this page.  Then right click on the Main Project CppGnuAutoTools and select Create NBM:<br/>
+![Create NBM](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/BldSrc/CreateNBM.png)
+<br/>
+<br/>
+
+[Sign the NBM File](sign_nbm)
+
+#= Install Fresh Build =
+<br/>
+To install the plugin again after building, follow the steps outlined in the [Installation](autotools_install) page.  The only difference is select your newly built nbm file instead of downloading.
+<br/>
+
 #= Installing =
 You should uninstall your current version of this plugin before running.
 To uninstall select Plugins:
@@ -143,17 +157,5 @@ If you want to test your changes, then select Run. <br/>
 Run will start another instance of Netbeans 8.0 with the new plugin code temporarily installed in the new instance of Netbeans only.
 <br/>
 <br/>
-#= Creating the NBM file =
-<br/>
-Once all your changes are complete, you will need to recreate the nbm file used to install your plugin.  To do that close all projects and reopen the CppGnuAutoTools Netbeans plugin project as shown earlier on this page.  Then right click on the Main Project CppGnuAutoTools and select Create NBM:<br/>
-![Create NBM](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/BldSrc/CreateNBM.png)
-<br/>
-<br/>
-#= Install Fresh Build =
-<br/>
-To install the plugin again after building, follow the steps outlined in the [Installation](autotools_install) page.  The only difference is select your newly built nbm file instead of downloading.
-<br/>
-
-[Sign the NBM File](sign_nbm)
 
 [return to Home](Home)

@@ -5,7 +5,7 @@
 First download the file:<br/>
 [org-netbeans-modules-cppgnuautotools.nbm](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/build/org-netbeans-modules-cppgnuautotools.nbm)
 <br/>
-Then start Netbeans 7.4 on Ubuntu 12.04 or greater.
+Then start Netbeans 8.0.3 on Ubuntu 14.04 or greater.
 <br/>
 Select Tools->Plugins:
 <br/>

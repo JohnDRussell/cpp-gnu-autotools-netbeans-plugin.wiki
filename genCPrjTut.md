@@ -61,9 +61,12 @@ Now your project has a makefile. What you should do now is
   * Select File->New Project again.
 <br/>
 <br/>
-NOTE: MAKE SURE YOU CLOSE NETBEANS BEFORE CREATING A C++ PROJECT OF EXISTING SOURCES!!!
+<br/>
+<b>NOTE: MAKE SURE YOU CLOSE NETBEANS BEFORE CREATING A C++ PROJECT OF EXISTING SOURCES!!!
 OTHERWISE, THE AUTOTOOLS INSTANCE WILL FIND AN AUTOTOOLS PROJECT AND NOT LET C++
-HAVE THE PROJECT.  IT WILL TELL YOU, "A PROJECT ALREADY EXISTS AS AN AUTOTOOLS PROJECT"!!!
+HAVE THE PROJECT.  IT WILL TELL YOU, "A PROJECT ALREADY EXISTS AS AN AUTOTOOLS PROJECT"!!!</b>
+<br/>
+<br/>
 <br/>
 This time select Category: C/C++ with Project type C/C++ Project with Existing Sources:<br/>
 ![Existing Sources](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/CTut/ExistingSources.png)

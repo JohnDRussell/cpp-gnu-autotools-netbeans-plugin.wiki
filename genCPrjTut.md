@@ -5,8 +5,11 @@
 To create a new Autotools style deployable project follow this tutorial.
 
 To follow along and build this tutorial you will need to install:
+* sudo apt-get install autoconf
 * sudo apt-get install intltool
 * sudo apt-get install libglib2.0-dev
+
+The above installs will install Autotools, international tool and glib2.0
 
 Start up Netbeans 8.0.3 and make sure the CppGnuAutotools plugin is properly installed See [Installing CppGnuAutotools Plugin](autotools_install).
 

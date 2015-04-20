@@ -11,7 +11,7 @@ Then I installed VirtualBox and created a 32 bit Ubuntu virtual machine.
 Start up the 32 bit virtual machine.
 Then download all the sources.<br/>
 You can download all with the zip option:<br/>
-![Download Zip](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/BldSrc/DwnZipGitHub.png)
+![Download Zip](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/BldSrc/DwnZipGitHubArw.png)
 <br/>
 
 Or you can clone with git.

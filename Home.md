@@ -52,4 +52,4 @@ In the Autotools menu you will find:
 #= Build from source =
 [Building from source](buildFromSource)
 
-[Sign the NMB file](sign_nmb)
+[Sign the NBM file](sign_nbm)

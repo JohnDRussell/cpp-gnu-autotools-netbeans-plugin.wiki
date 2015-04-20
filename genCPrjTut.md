@@ -38,10 +38,10 @@ Notice the dialog for AutoMake:<br/>
 ![Automake dialog](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/CTut/automake_dialog.png)
 <br/>
 Automake has many more options than libtoolize.  Some have more, some have less.<br/>
-Before you run !AutoMake on a new project like this you will need to make one selection.  Select the "--add-missing" option before you press the <b>Execute</b> button:<br/>
+Before you run AutoMake on a new project like this you will need to make one selection.  Select the "--add-missing" option before you press the <b>Execute</b> button:<br/>
 ![Automake dialog missingsel](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/CTut/automake_dialog_missingsel.png)
 <br/>
-Then <b>Run !AutoConf</b><br/>
+Then <b>Run AutoConf</b><br/>
 And finally run the configure script with <b>Run Configure</b><br/>
 <br/>
 If you are not happy with the settings you chose and would like to start over again, then simply select the clean autotools files and that will bring your project back to the way it was when you just created it.<br/>

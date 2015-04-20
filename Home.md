@@ -40,9 +40,9 @@ Provides a menu item in the Run menu called Autotools.
 In the Autotools menu you will find:
   * Libtoolize On Project
   * ACLocal On Project
-  * !AutoHeader On Project
-  * !AutoMake On Project
-  * !AutoConf On Project
+  * AutoHeader On Project
+  * AutoMake On Project
+  * AutoConf On Project
   * Configure Project
   * Clean Autotools Files
 

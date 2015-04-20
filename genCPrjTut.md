@@ -11,7 +11,7 @@ To follow along and build this tutorial you will need to install:
 
 The above installs will install Autotools, international tool and glib2.0
 
-Start up Netbeans 8.0.3 and make sure the CppGnuAutotools plugin is properly installed See [Installing CppGnuAutotools Plugin](autotools_install).
+Start up Netbeans 8.0 and make sure the CppGnuAutotools plugin is properly installed See [Installing CppGnuAutotools Plugin](autotools_install).
 
 Start by selecting New Project... from the File menu.  Then navigate
 to the C/C++ section and<br/>
@@ -59,6 +59,8 @@ Now your project has a makefile. What you should do now is
   * Close Netbeans.
   * Open Netbeans back up
   * Select File->New Project again.
+<br/>
+<br/>
 <br/>
 This time select Category: C/C++ with Project type C/C++ Project with Existing Sources:<br/>
 ![Existing Sources](https://github.com/JohnDRussell/cpp-gnu-autotools-netbeans-plugin/blob/master/cpp_projects/images/CTut/ExistingSources.png)

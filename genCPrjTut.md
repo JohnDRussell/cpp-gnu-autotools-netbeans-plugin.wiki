@@ -60,14 +60,10 @@ Now your project has a makefile. What you should do now is
 * Open Netbeans back up
 * Select File->New Project again.
 
-
-<br/>
-<br/>
 <br/>
 <b>NOTE: MAKE SURE YOU CLOSE NETBEANS BEFORE CREATING A C++ PROJECT OF EXISTING SOURCES!!!
 OTHERWISE, THE AUTOTOOLS INSTANCE WILL FIND AN AUTOTOOLS PROJECT AND NOT LET C++
 HAVE THE PROJECT.  IT WILL TELL YOU, "A PROJECT ALREADY EXISTS AS AN AUTOTOOLS PROJECT"!!!</b>
-<br/>
 <br/>
 <br/>
 This time select Category: C/C++ with Project type C/C++ Project with Existing Sources:<br/>

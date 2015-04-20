@@ -5,10 +5,8 @@
 To create a new Autotools style deployable project follow this tutorial.
 
 To follow along and build this tutorial you will need to install:
-
-sudo apt-get install intltool
-
-sudo apt-get install libglib2.0-dev
+* sudo apt-get install intltool
+* sudo apt-get install libglib2.0-dev
 
 Start up Netbeans 7.4 and make sure the CppGnuAutotools plugin is properly installed See [Installing CppGnuAutotools Plugin](autotools_install).
 

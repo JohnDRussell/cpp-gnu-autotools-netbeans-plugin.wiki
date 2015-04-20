@@ -1,4 +1,4 @@
-#= Sign the NMB File =
+#= Sign the NBM File =
 
 Though there is not yet any GUI support for this, here are the instructions.
 
